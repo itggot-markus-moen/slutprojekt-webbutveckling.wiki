@@ -1,0 +1,1 @@
+![Info](C:\Users\markus.moen\Documents\GitHub\slutprojekt-webbutveckling\misc>info.jpg)
