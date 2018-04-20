@@ -1,11 +1,13 @@
-# Datum
+# 20/4-18
 
 ## Vad har jag gjort idag?
 
-
+Idag så har jag gjort min planering och börjat göra min layout.
 
 ## Vad har jag lärt mig/ vad var svårt?
 
-
+Jag har repeterat lite erb och scss då jag skrev in de i mina nya mappar.
 
 ## Vad ska jag göra nästa gång? 
+
+Nästa gång så ska jag fortsätta med min sida. Förhoppningsvis så blir jag klar med layouten och hinner börja på startsidan.
