@@ -1,3 +1,18 @@
+# 4/5-18
+
+## Vad har jag gjort idag?
+
+Jag har försökt göra ett bildspel men lyckades inte. Fick ett förslag på hur man kan göra som verkar bättre än det jag har försökt.
+
+## Vad har jag lärt mig/ vad var svårt?
+
+Jag har lärt mig att man kan ha flera klasser på ett element.
+
+## Vad ska jag göra nästa gång? 
+
+Göra ett bildspel som fungerar.
+
+
 # 27/4-18
 
 ## Vad har jag gjort idag?
