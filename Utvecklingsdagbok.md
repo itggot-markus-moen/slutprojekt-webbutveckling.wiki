@@ -1,3 +1,18 @@
+# 17/5-18
+
+## Vad har jag gjort idag?
+
+Jag har lagt in ett simpelt bildspel som byter bild automatiskt.
+
+## Vad har jag lärt mig/vad var svårt?
+
+Jag har börjat förstå lite grann hur javascript fungerar.
+
+## Vad ska jag göra nästa gång?
+
+Jag ska snygga till bildspelet, försöka göra så att man kan byta bild manuellt och sedan börja på en av de andra sidorna.
+
+
 # 4/5-18
 
 ## Vad har jag gjort idag?
