@@ -1,3 +1,18 @@
+# 18/5-18
+
+## Vad har jag gjort idag?
+
+Jag har gjort så att mitt bildspel använder knappar istället för tid.
+
+## Vad har jag lärt mig/vad var svårt?
+
+Jag har lärt mig att använda javascript mycket bättre.
+
+## Vad ska jag göra nästa gång?
+
+Jag ska göra sälj sidan och mer om jag hinner.
+
+
 # 17/5-18
 
 ## Vad har jag gjort idag?
