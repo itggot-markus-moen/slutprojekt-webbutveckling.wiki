@@ -1,3 +1,18 @@
+# 19/5-18
+
+## Vad har jag gjort idag?
+
+Jag har fixat grundläggande versioner av alla mina sidor. Just nu är det många placeholders som måste bytas ut.
+
+## Vad har jag lärt mig/vad var svårt?
+
+Jag har lärt mig hur man gör en checkbox.
+
+## Vad ska jag göra nästa gång?
+
+Jag ska fixa spritesheet, bilder och byta ut mina placeholders.
+
+
 # 18/5-18
 
 ## Vad har jag gjort idag?
