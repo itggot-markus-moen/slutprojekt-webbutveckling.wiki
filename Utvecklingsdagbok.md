@@ -1,3 +1,18 @@
+# 22/5-18
+
+## Vad har jag gjort idag? 
+
+Jag har implementerat ett spritesheet och ändrat till viewport height och width.
+
+Vad har jag lärt mig/vad var svårt?
+
+Jag hade en del problem med att fixa mitt spritesheet.
+
+## Vad ska jag göra nästa gång?
+
+Jag ska photoshoppa och fixa mediaqueries.
+
+
 # 19/5-18
 
 ## Vad har jag gjort idag?
