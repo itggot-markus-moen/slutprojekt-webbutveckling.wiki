@@ -1,3 +1,18 @@
+# 24/5-18
+
+## Vad har jag gjort idag?
+
+Jag har lagt till lite mediaqueries för startsidan och javascript för säljarsidan. Jag har också photoshoppat.
+
+## Vad har jag lärt mig/vad var svårt?
+
+Jag har lärt mig hur opacity och visibility fungerar (css).
+
+## Vad ska jag göra nästa gång?
+
+Jag ska kanske fixa en bild till och mer mediaqueries.
+
+
 # 22/5-18
 
 ## Vad har jag gjort idag? 
