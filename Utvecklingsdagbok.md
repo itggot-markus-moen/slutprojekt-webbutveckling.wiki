@@ -1,3 +1,18 @@
+# 25/5-18
+
+## Vad har jag gjort idag?
+
+Jag har lagt till en till bild och mer mediaqueries.
+
+## Vad har jag lärt mig/vad var svårt?
+
+Mediaqueries ställde till med en del problem som tog ett tag att lösa.
+
+## Vad ska jag göra nästa gång?
+
+Spela in en video för jag är klar!
+
+
 # 24/5-18
 
 ## Vad har jag gjort idag?
